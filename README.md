@@ -2,8 +2,6 @@
 
 A classic **Number Guessing Game** built in Java where you try to guess a secret number between **1 and 1000** within **9 attempts**.
 
-![Number Guesser Demo](https://via.placeholder.com/800x400/1E3A8A/60A5FA?text=Number+Guesser+Game)
-
 ## ✨ Features
 
 - **Random Number Generation** (1 to 1000)
